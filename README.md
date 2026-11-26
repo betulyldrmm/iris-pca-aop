@@ -7,7 +7,7 @@ Iris veri seti üzerinde **Temel Bileşenler Analizi (PCA)** uygulayan ve bu sü
 ![Maven](https://img.shields.io/badge/Maven-3.9-red)
 ![Tests](https://img.shields.io/badge/testler-17%20başarılı-brightgreen)
 
-> Kırklareli Üniversitesi · Yazılım Mühendisliği · Nesneye Yönelik Programlama dersi ödevi
+
 
 ---
 
