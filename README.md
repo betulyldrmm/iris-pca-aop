@@ -414,7 +414,7 @@ mvn test
 
 ## Video
 
-Projenin anlatım videosu: **[YouTube bağlantısı buraya eklenecek](https://youtube.com/)**
+Projenin anlatım videosu: **[Videoyu izle](https://youtu.be/C8op5vofDno)**
 
 ---
 
