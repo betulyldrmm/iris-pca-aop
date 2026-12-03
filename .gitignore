@@ -8,3 +8,4 @@ output/
 .DS_Store
 build.log
 *.log
+Claude outputs/
